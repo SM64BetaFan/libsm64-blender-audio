@@ -33,3 +33,6 @@ Before opening Blender make sure you have an XInput controller connected if you 
 - Moving platform support
 - Camera integration
 - Linking against custom decomp builds (modified controls/Mario model/etc)
+
+### THIS IS NOT MINE
+- This was originally made by the LibSM64 team, I just added audio support.
